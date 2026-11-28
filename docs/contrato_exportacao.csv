@@ -1,0 +1,352 @@
+﻿secao,origem,campo,chave_logica,tipo_json_observado,unidade_ou_conceito,registros_secao,nulos_no_retrato
+autorizacoes_mensais,pagamentos_gold.autorizacoes_mensais,mes,sim,texto,data/período UTC,12,0
+autorizacoes_mensais,pagamentos_gold.autorizacoes_mensais,tentativas,não,inteiro,"contagem, flag ou categoria conforme tipo e código",12,0
+autorizacoes_mensais,pagamentos_gold.autorizacoes_mensais,aprovadas,não,inteiro,"contagem, flag ou categoria conforme tipo e código",12,0
+autorizacoes_mensais,pagamentos_gold.autorizacoes_mensais,recusadas,não,inteiro,"contagem, flag ou categoria conforme tipo e código",12,0
+autorizacoes_mensais,pagamentos_gold.autorizacoes_mensais,indeterminadas,não,inteiro,"contagem, flag ou categoria conforme tipo e código",12,0
+autorizacoes_mensais,pagamentos_gold.autorizacoes_mensais,retransmissoes,não,inteiro,"contagem, flag ou categoria conforme tipo e código",12,0
+autorizacoes_mensais,pagamentos_gold.autorizacoes_mensais,volume_tentativas_centavos,não,inteiro,centavos BRL,12,0
+autorizacoes_mensais,pagamentos_gold.autorizacoes_mensais,volume_aprovado_centavos,não,inteiro,centavos BRL,12,0
+autorizacoes_mensais,pagamentos_gold.autorizacoes_mensais,volume_recusado_centavos,não,inteiro,centavos BRL,12,0
+coortes_mensais,pagamentos_gold.coortes_mensais,mes_indice,sim,texto,data/período UTC,22,0
+coortes_mensais,pagamentos_gold.coortes_mensais,decisao_indice,sim,texto,categoria/texto ou flag conforme tipo,22,0
+coortes_mensais,pagamentos_gold.coortes_mensais,clientes_indice,não,inteiro,"contagem, flag ou categoria conforme tipo e código",22,0
+coortes_mensais,pagamentos_gold.coortes_mensais,base_30d,não,inteiro,"contagem, flag ou categoria conforme tipo e código",22,0
+coortes_mensais,pagamentos_gold.coortes_mensais,imaturos_30d,não,inteiro,"contagem, flag ou categoria conforme tipo e código",22,0
+coortes_mensais,pagamentos_gold.coortes_mensais,recorrentes_30d,não,inteiro,"contagem, flag ou categoria conforme tipo e código",22,0
+coortes_mensais,pagamentos_gold.coortes_mensais,novas_confirmacoes_30d,não,inteiro,"contagem, flag ou categoria conforme tipo e código",22,0
+coortes_mensais,pagamentos_gold.coortes_mensais,base_reduzida,não,inteiro,"contagem, flag ou categoria conforme tipo e código",22,0
+coortes_uso_anterior,pagamentos_gold.coortes_uso_anterior,faixa_uso_anterior,sim,texto,"contagem, flag ou categoria conforme tipo e código",6,0
+coortes_uso_anterior,pagamentos_gold.coortes_uso_anterior,decisao_indice,sim,texto,categoria/texto ou flag conforme tipo,6,0
+coortes_uso_anterior,pagamentos_gold.coortes_uso_anterior,clientes_indice,não,inteiro,"contagem, flag ou categoria conforme tipo e código",6,0
+coortes_uso_anterior,pagamentos_gold.coortes_uso_anterior,base_30d,não,inteiro,"contagem, flag ou categoria conforme tipo e código",6,0
+coortes_uso_anterior,pagamentos_gold.coortes_uso_anterior,imaturos_30d,não,inteiro,"contagem, flag ou categoria conforme tipo e código",6,0
+coortes_uso_anterior,pagamentos_gold.coortes_uso_anterior,recorrentes_30d,não,inteiro,"contagem, flag ou categoria conforme tipo e código",6,0
+coortes_uso_anterior,pagamentos_gold.coortes_uso_anterior,novas_confirmacoes_30d,não,inteiro,"contagem, flag ou categoria conforme tipo e código",6,0
+coortes_uso_anterior,pagamentos_gold.coortes_uso_anterior,base_reduzida,não,inteiro,"contagem, flag ou categoria conforme tipo e código",6,0
+crm_dimensionamento,pagamentos_gold.dimensionamento_piloto_crm,metrica,sim,texto,"contagem, flag ou categoria conforme tipo e código",9,0
+crm_dimensionamento,pagamentos_gold.dimensionamento_piloto_crm,unidade,não,texto,"contagem, flag ou categoria conforme tipo e código",9,0
+crm_dimensionamento,pagamentos_gold.dimensionamento_piloto_crm,referencia_historica,não,decimal,ver campo unidade,9,0
+crm_dimensionamento,pagamentos_gold.dimensionamento_piloto_crm,mde_teorico,não,decimal,ver campo unidade,9,0
+crm_dimensionamento,pagamentos_gold.dimensionamento_piloto_crm,efeito_alvo,sim,decimal,ver campo unidade,9,0
+crm_dimensionamento,pagamentos_gold.dimensionamento_piloto_crm,n_teorico_por_grupo,não,inteiro,"contagem, flag ou categoria conforme tipo e código",9,0
+crm_dimensionamento,pagamentos_gold.dimensionamento_piloto_crm,n_teorico_total,não,inteiro,"contagem, flag ou categoria conforme tipo e código",9,0
+crm_dimensionamento,pagamentos_gold.dimensionamento_piloto_crm,n_disponivel_por_grupo,não,inteiro,"contagem, flag ou categoria conforme tipo e código",9,0
+crm_dimensionamento,pagamentos_gold.dimensionamento_piloto_crm,amostra_suficiente_aprox,não,inteiro,"contagem, flag ou categoria conforme tipo e código",9,6
+crm_dimensionamento,pagamentos_gold.dimensionamento_piloto_crm,eventos_esperados_por_grupo,não,decimal,"contagem, flag ou categoria conforme tipo e código",9,0
+crm_dimensionamento,pagamentos_gold.dimensionamento_piloto_crm,conclusao_planejamento,não,texto,"contagem, flag ou categoria conforme tipo e código",9,0
+crm_elegibilidade,pagamentos_gold.elegibilidade_crm,status_elegibilidade,sim,texto,categoria/texto ou flag conforme tipo,9,0
+crm_elegibilidade,pagamentos_gold.elegibilidade_crm,episodios,não,inteiro,"contagem, flag ou categoria conforme tipo e código",9,0
+crm_elegibilidade,pagamentos_gold.elegibilidade_crm,clientes_distintos,não,inteiro,"contagem, flag ou categoria conforme tipo e código",9,0
+crm_elegibilidade,pagamentos_gold.elegibilidade_crm,episodios_elegiveis,não,inteiro,"contagem, flag ou categoria conforme tipo e código",9,0
+crm_elegibilidade,pagamentos_gold.elegibilidade_crm,indices_selecionados,não,inteiro,"contagem, flag ou categoria conforme tipo e código",9,0
+crm_elegibilidade,pagamentos_gold.elegibilidade_crm,indices_maduros_30d,não,inteiro,"contagem, flag ou categoria conforme tipo e código",9,0
+crm_equilibrio,pagamentos_gold.equilibrio_piloto_crm,estrato,sim,texto,"contagem, flag ou categoria conforme tipo e código",4,0
+crm_equilibrio,pagamentos_gold.equilibrio_piloto_crm,clientes,não,inteiro,"contagem, flag ou categoria conforme tipo e código",4,0
+crm_equilibrio,pagamentos_gold.equilibrio_piloto_crm,tratamento,não,inteiro,"contagem, flag ou categoria conforme tipo e código",4,0
+crm_equilibrio,pagamentos_gold.equilibrio_piloto_crm,controle,não,inteiro,"contagem, flag ou categoria conforme tipo e código",4,0
+crm_equilibrio,pagamentos_gold.equilibrio_piloto_crm,valor_medio_tratamento_brl,não,decimal,BRL,4,0
+crm_equilibrio,pagamentos_gold.equilibrio_piloto_crm,valor_medio_controle_brl,não,decimal,BRL,4,0
+crm_estratos,pagamentos_gold.indices_piloto_crm,canal_crm_simulado,sim,texto,"contagem, flag ou categoria conforme tipo e código",4,0
+crm_estratos,pagamentos_gold.indices_piloto_crm,faixa_uso_anterior,sim,texto,"contagem, flag ou categoria conforme tipo e código",4,0
+crm_estratos,pagamentos_gold.indices_piloto_crm,indices,não,inteiro,"contagem, flag ou categoria conforme tipo e código",4,0
+crm_estratos,pagamentos_gold.indices_piloto_crm,indices_maduros_30d,não,inteiro,"contagem, flag ou categoria conforme tipo e código",4,0
+crm_estratos,pagamentos_gold.indices_piloto_crm,indices_imaturos_30d,não,inteiro,"contagem, flag ou categoria conforme tipo e código",4,0
+crm_historico,pagamentos_gold.referencia_historica_piloto_crm,clientes,sim,inteiro,"contagem, flag ou categoria conforme tipo e código",1,0
+crm_historico,pagamentos_gold.referencia_historica_piloto_crm,aprovacoes_7d,não,inteiro,"contagem, flag ou categoria conforme tipo e código",1,0
+crm_historico,pagamentos_gold.referencia_historica_piloto_crm,confirmacoes_7d,não,inteiro,"contagem, flag ou categoria conforme tipo e código",1,0
+crm_historico,pagamentos_gold.referencia_historica_piloto_crm,recorrentes_30d,não,inteiro,"contagem, flag ou categoria conforme tipo e código",1,0
+crm_historico,pagamentos_gold.referencia_historica_piloto_crm,contribuicao_30d_centavos,não,inteiro,centavos BRL,1,0
+crm_protecoes,pagamentos_gold.protecoes_simulacao_crm,cenario,sim,texto,"contagem, flag ou categoria conforme tipo e código",6,0
+crm_protecoes,pagamentos_gold.protecoes_simulacao_crm,violacoes_eligibilidade_teste,não,inteiro,"contagem, flag ou categoria conforme tipo e código",6,0
+crm_protecoes,pagamentos_gold.protecoes_simulacao_crm,contatos_reais_executados,não,inteiro,"contagem, flag ou categoria conforme tipo e código",6,0
+crm_protecoes,pagamentos_gold.protecoes_simulacao_crm,reclamacoes_reais,não,nulo,"contagem, flag ou categoria conforme tipo e código",6,6
+crm_protecoes,pagamentos_gold.protecoes_simulacao_crm,descadastros_reais,não,nulo,"contagem, flag ou categoria conforme tipo e código",6,6
+crm_protecoes,pagamentos_gold.protecoes_simulacao_crm,entregas_reais,não,nulo,"contagem, flag ou categoria conforme tipo e código",6,6
+crm_protecoes,pagamentos_gold.protecoes_simulacao_crm,custo_real_centavos,não,nulo,centavos BRL,6,6
+crm_protecoes,pagamentos_gold.protecoes_simulacao_crm,escopo,não,texto,"contagem, flag ou categoria conforme tipo e código",6,0
+crm_protecoes,pagamentos_gold.protecoes_simulacao_crm,liberacao,não,texto,"contagem, flag ou categoria conforme tipo e código",6,0
+crm_sensibilidade,pagamentos_gold.sensibilidade_amostra_crm,cenario,sim,texto,"contagem, flag ou categoria conforme tipo e código",10,0
+crm_sensibilidade,pagamentos_gold.sensibilidade_amostra_crm,n_por_grupo,sim,inteiro,"contagem, flag ou categoria conforme tipo e código",10,0
+crm_sensibilidade,pagamentos_gold.sensibilidade_amostra_crm,repeticoes,não,inteiro,"contagem, flag ou categoria conforme tipo e código",10,0
+crm_sensibilidade,pagamentos_gold.sensibilidade_amostra_crm,media_incremento_1000_brl,não,decimal,BRL,10,0
+crm_sensibilidade,pagamentos_gold.sensibilidade_amostra_crm,p025_incremento_1000_brl,não,decimal,BRL,10,0
+crm_sensibilidade,pagamentos_gold.sensibilidade_amostra_crm,p975_incremento_1000_brl,não,decimal,BRL,10,0
+crm_sensibilidade,pagamentos_gold.sensibilidade_amostra_crm,frequencia_ic_positivo,não,decimal,proporção,10,0
+crm_sensibilidade,pagamentos_gold.sensibilidade_amostra_crm,frequencia_criterio,não,decimal,proporção,10,0
+crm_sensibilidade,pagamentos_gold.sensibilidade_amostra_crm,interpretacao,não,texto,"contagem, flag ou categoria conforme tipo e código",10,0
+crm_simulacao,pagamentos_gold.efeitos_simulados_crm,cenario,sim,texto,"contagem, flag ou categoria conforme tipo e código",6,0
+crm_simulacao,pagamentos_gold.efeitos_simulados_crm,resposta_bp,não,inteiro,pontos-base,6,0
+crm_simulacao,pagamentos_gold.efeitos_simulados_crm,reversao_bp,não,inteiro,pontos-base,6,0
+crm_simulacao,pagamentos_gold.efeitos_simulados_crm,perda_bp,não,inteiro,pontos-base,6,0
+crm_simulacao,pagamentos_gold.efeitos_simulados_crm,custo_premissa_centavos,não,inteiro,centavos BRL,6,0
+crm_simulacao,pagamentos_gold.efeitos_simulados_crm,n_tratamento,não,inteiro,"contagem, flag ou categoria conforme tipo e código",6,0
+crm_simulacao,pagamentos_gold.efeitos_simulados_crm,n_controle,não,inteiro,"contagem, flag ou categoria conforme tipo e código",6,0
+crm_simulacao,pagamentos_gold.efeitos_simulados_crm,confirmados_t,não,inteiro,"contagem, flag ou categoria conforme tipo e código",6,0
+crm_simulacao,pagamentos_gold.efeitos_simulados_crm,confirmados_c,não,inteiro,"contagem, flag ou categoria conforme tipo e código",6,0
+crm_simulacao,pagamentos_gold.efeitos_simulados_crm,confirmacoes_extras_t,não,inteiro,"contagem, flag ou categoria conforme tipo e código",6,0
+crm_simulacao,pagamentos_gold.efeitos_simulados_crm,perdas_extras_t,não,inteiro,"contagem, flag ou categoria conforme tipo e código",6,0
+crm_simulacao,pagamentos_gold.efeitos_simulados_crm,incremento_1000_brl,não,decimal,BRL,6,0
+crm_simulacao,pagamentos_gold.efeitos_simulados_crm,ic95_inf_1000_brl,não,decimal,BRL,6,0
+crm_simulacao,pagamentos_gold.efeitos_simulados_crm,ic95_sup_1000_brl,não,decimal,BRL,6,0
+crm_simulacao,pagamentos_gold.efeitos_simulados_crm,incremento_esperado_modelo_1000_brl,não,decimal,BRL,6,0
+crm_simulacao,pagamentos_gold.efeitos_simulados_crm,resposta_equilibrio_pct,não,decimal,percentual 0–100,6,2
+crm_simulacao,pagamentos_gold.efeitos_simulados_crm,resposta_meta_pct,não,decimal,percentual 0–100,6,2
+crm_simulacao,pagamentos_gold.efeitos_simulados_crm,criterio_financeiro_simulado,não,inteiro,"contagem, flag ou categoria conforme tipo e código",6,0
+crm_simulacao,pagamentos_gold.efeitos_simulados_crm,decisao_operacional,não,texto,categoria/texto ou flag conforme tipo,6,0
+crm_simulacao,pagamentos_gold.efeitos_simulados_crm,limite_inferencia,não,texto,"contagem, flag ou categoria conforme tipo e código",6,0
+episodios_mensais,pagamentos_gold.episodios_mensais,mes,sim,texto,data/período UTC,12,0
+episodios_mensais,pagamentos_gold.episodios_mensais,episodios,não,inteiro,"contagem, flag ou categoria conforme tipo e código",12,0
+episodios_mensais,pagamentos_gold.episodios_mensais,tentativas_associadas,não,inteiro,"contagem, flag ou categoria conforme tipo e código",12,0
+episodios_mensais,pagamentos_gold.episodios_mensais,aprovados_inicio,não,inteiro,"contagem, flag ou categoria conforme tipo e código",12,0
+episodios_mensais,pagamentos_gold.episodios_mensais,recusados_inicio,não,inteiro,"contagem, flag ou categoria conforme tipo e código",12,0
+episodios_mensais,pagamentos_gold.episodios_mensais,indeterminados_inicio,não,inteiro,"contagem, flag ou categoria conforme tipo e código",12,0
+episodios_mensais,pagamentos_gold.episodios_mensais,base_24h,não,inteiro,"contagem, flag ou categoria conforme tipo e código",12,0
+episodios_mensais,pagamentos_gold.episodios_mensais,recuperados_24h,não,inteiro,"contagem, flag ou categoria conforme tipo e código",12,0
+episodios_mensais,pagamentos_gold.episodios_mensais,base_7d,não,inteiro,"contagem, flag ou categoria conforme tipo e código",12,0
+episodios_mensais,pagamentos_gold.episodios_mensais,recuperados_7d,não,inteiro,"contagem, flag ou categoria conforme tipo e código",12,0
+episodios_mensais,pagamentos_gold.episodios_mensais,confirmados_7d,não,inteiro,"contagem, flag ou categoria conforme tipo e código",12,0
+episodios_mensais,pagamentos_gold.episodios_mensais,sem_aprovacao_7d,não,inteiro,"contagem, flag ou categoria conforme tipo e código",12,0
+episodios_mensais,pagamentos_gold.episodios_mensais,sem_acompanhamento_7d,não,inteiro,"contagem, flag ou categoria conforme tipo e código",12,0
+episodios_mensais,pagamentos_gold.episodios_mensais,volume_episodios_centavos,não,inteiro,centavos BRL,12,0
+episodios_mensais,pagamentos_gold.episodios_mensais,volume_recusado_inicio_centavos,não,inteiro,centavos BRL,12,0
+episodios_mensais,pagamentos_gold.episodios_mensais,volume_sem_aprovacao_7d_centavos,não,inteiro,centavos BRL,12,0
+financeiro_mensal,pagamentos_gold.financeiro_mensal,mes,sim,texto,data/período UTC,12,0
+financeiro_mensal,pagamentos_gold.financeiro_mensal,eventos,não,inteiro,"contagem, flag ou categoria conforme tipo e código",12,0
+financeiro_mensal,pagamentos_gold.financeiro_mensal,confirmacoes,não,inteiro,"contagem, flag ou categoria conforme tipo e código",12,0
+financeiro_mensal,pagamentos_gold.financeiro_mensal,reversoes,não,inteiro,"contagem, flag ou categoria conforme tipo e código",12,0
+financeiro_mensal,pagamentos_gold.financeiro_mensal,eventos_perda,não,inteiro,"contagem, flag ou categoria conforme tipo e código",12,0
+financeiro_mensal,pagamentos_gold.financeiro_mensal,volume_confirmado_centavos,não,inteiro,centavos BRL,12,0
+financeiro_mensal,pagamentos_gold.financeiro_mensal,volume_revertido_centavos,não,inteiro,centavos BRL,12,0
+financeiro_mensal,pagamentos_gold.financeiro_mensal,volume_liquido_centavos,não,inteiro,centavos BRL,12,0
+financeiro_mensal,pagamentos_gold.financeiro_mensal,receita_liquida_centavos,não,inteiro,centavos BRL,12,0
+financeiro_mensal,pagamentos_gold.financeiro_mensal,custo_centavos,não,inteiro,centavos BRL,12,0
+financeiro_mensal,pagamentos_gold.financeiro_mensal,perda_centavos,não,inteiro,centavos BRL,12,0
+financeiro_mensal,pagamentos_gold.financeiro_mensal,contribuicao_centavos,não,inteiro,centavos BRL,12,0
+friccoes_canal,pagamentos_gold.friccoes_canal,canal,sim,texto,"contagem, flag ou categoria conforme tipo e código",2,0
+friccoes_canal,pagamentos_gold.friccoes_canal,episodios,não,inteiro,"contagem, flag ou categoria conforme tipo e código",2,0
+friccoes_canal,pagamentos_gold.friccoes_canal,aprovados_inicio,não,inteiro,"contagem, flag ou categoria conforme tipo e código",2,0
+friccoes_canal,pagamentos_gold.friccoes_canal,recusados_inicio,não,inteiro,"contagem, flag ou categoria conforme tipo e código",2,0
+friccoes_canal,pagamentos_gold.friccoes_canal,indeterminados_inicio,não,inteiro,"contagem, flag ou categoria conforme tipo e código",2,0
+friccoes_canal,pagamentos_gold.friccoes_canal,decisoes_definidas,não,inteiro,"contagem, flag ou categoria conforme tipo e código",2,0
+friccoes_canal,pagamentos_gold.friccoes_canal,base_7d,não,inteiro,"contagem, flag ou categoria conforme tipo e código",2,0
+friccoes_canal,pagamentos_gold.friccoes_canal,recuperados_7d,não,inteiro,"contagem, flag ou categoria conforme tipo e código",2,0
+friccoes_canal,pagamentos_gold.friccoes_canal,confirmados_7d,não,inteiro,"contagem, flag ou categoria conforme tipo e código",2,0
+friccoes_canal,pagamentos_gold.friccoes_canal,sem_aprovacao_7d,não,inteiro,"contagem, flag ou categoria conforme tipo e código",2,0
+friccoes_canal,pagamentos_gold.friccoes_canal,volume_sem_aprovacao_7d_centavos,não,inteiro,centavos BRL,2,0
+friccoes_canal,pagamentos_gold.friccoes_canal,taxa_recusa_padronizada,não,decimal,proporção,2,0
+friccoes_canal,pagamentos_gold.friccoes_canal,meses_com_suporte,não,inteiro,"contagem, flag ou categoria conforme tipo e código",2,0
+friccoes_horario_canal,pagamentos_gold.friccoes_horario_canal,canal,sim,texto,"contagem, flag ou categoria conforme tipo e código",56,0
+friccoes_horario_canal,pagamentos_gold.friccoes_horario_canal,dia_semana,sim,inteiro,hora UTC / dia Spark 1=domingo,56,0
+friccoes_horario_canal,pagamentos_gold.friccoes_horario_canal,hora_inicio_utc,sim,inteiro,hora UTC / dia Spark 1=domingo,56,0
+friccoes_horario_canal,pagamentos_gold.friccoes_horario_canal,episodios,não,inteiro,"contagem, flag ou categoria conforme tipo e código",56,0
+friccoes_horario_canal,pagamentos_gold.friccoes_horario_canal,decisoes_definidas,não,inteiro,"contagem, flag ou categoria conforme tipo e código",56,0
+friccoes_horario_canal,pagamentos_gold.friccoes_horario_canal,recusados_inicio,não,inteiro,"contagem, flag ou categoria conforme tipo e código",56,0
+friccoes_horario_canal,pagamentos_gold.friccoes_horario_canal,amostra_reduzida,não,inteiro,"contagem, flag ou categoria conforme tipo e código",56,0
+friccoes_mensais_canal,pagamentos_gold.friccoes_mensais_canal,mes,sim,texto,data/período UTC,24,0
+friccoes_mensais_canal,pagamentos_gold.friccoes_mensais_canal,canal,sim,texto,"contagem, flag ou categoria conforme tipo e código",24,0
+friccoes_mensais_canal,pagamentos_gold.friccoes_mensais_canal,episodios,não,inteiro,"contagem, flag ou categoria conforme tipo e código",24,0
+friccoes_mensais_canal,pagamentos_gold.friccoes_mensais_canal,aprovados_inicio,não,inteiro,"contagem, flag ou categoria conforme tipo e código",24,0
+friccoes_mensais_canal,pagamentos_gold.friccoes_mensais_canal,recusados_inicio,não,inteiro,"contagem, flag ou categoria conforme tipo e código",24,0
+friccoes_mensais_canal,pagamentos_gold.friccoes_mensais_canal,indeterminados_inicio,não,inteiro,"contagem, flag ou categoria conforme tipo e código",24,0
+friccoes_mensais_canal,pagamentos_gold.friccoes_mensais_canal,decisoes_definidas,não,inteiro,"contagem, flag ou categoria conforme tipo e código",24,0
+friccoes_mensais_canal,pagamentos_gold.friccoes_mensais_canal,base_7d,não,inteiro,"contagem, flag ou categoria conforme tipo e código",24,0
+friccoes_mensais_canal,pagamentos_gold.friccoes_mensais_canal,recuperados_7d,não,inteiro,"contagem, flag ou categoria conforme tipo e código",24,0
+friccoes_mensais_canal,pagamentos_gold.friccoes_mensais_canal,confirmados_7d,não,inteiro,"contagem, flag ou categoria conforme tipo e código",24,0
+friccoes_mensais_canal,pagamentos_gold.friccoes_mensais_canal,sem_aprovacao_7d,não,inteiro,"contagem, flag ou categoria conforme tipo e código",24,0
+friccoes_mensais_canal,pagamentos_gold.friccoes_mensais_canal,volume_sem_aprovacao_7d_centavos,não,inteiro,centavos BRL,24,0
+friccoes_motivo_canal,pagamentos_gold.friccoes_motivo_canal,canal,sim,texto,"contagem, flag ou categoria conforme tipo e código",14,0
+friccoes_motivo_canal,pagamentos_gold.friccoes_motivo_canal,motivo_inicial,sim,texto,categoria/texto ou flag conforme tipo,14,0
+friccoes_motivo_canal,pagamentos_gold.friccoes_motivo_canal,motivo_investigavel,não,inteiro,categoria/texto ou flag conforme tipo,14,0
+friccoes_motivo_canal,pagamentos_gold.friccoes_motivo_canal,episodios_recusados,não,inteiro,"contagem, flag ou categoria conforme tipo e código",14,0
+friccoes_motivo_canal,pagamentos_gold.friccoes_motivo_canal,base_7d,não,inteiro,"contagem, flag ou categoria conforme tipo e código",14,0
+friccoes_motivo_canal,pagamentos_gold.friccoes_motivo_canal,recuperados_7d,não,inteiro,"contagem, flag ou categoria conforme tipo e código",14,0
+friccoes_motivo_canal,pagamentos_gold.friccoes_motivo_canal,confirmados_7d,não,inteiro,"contagem, flag ou categoria conforme tipo e código",14,0
+friccoes_motivo_canal,pagamentos_gold.friccoes_motivo_canal,sem_aprovacao_7d,não,inteiro,"contagem, flag ou categoria conforme tipo e código",14,0
+friccoes_motivo_canal,pagamentos_gold.friccoes_motivo_canal,volume_sem_aprovacao_7d_centavos,não,inteiro,centavos BRL,14,0
+friccoes_motivo_canal,pagamentos_gold.friccoes_motivo_canal,decisoes_definidas_canal,não,inteiro,"contagem, flag ou categoria conforme tipo e código",14,0
+metadados,08A (metadados da exportação),clientes,não,inteiro,"contagem, flag ou categoria conforme tipo e código",1,0
+metadados,08A (metadados da exportação),contatos_reais,não,inteiro,"contagem, flag ou categoria conforme tipo e código",1,0
+metadados,08A (metadados da exportação),episodios,não,inteiro,"contagem, flag ou categoria conforme tipo e código",1,0
+metadados,08A (metadados da exportação),fuso,não,texto,"contagem, flag ou categoria conforme tipo e código",1,0
+metadados,08A (metadados da exportação),limite,não,texto,"contagem, flag ou categoria conforme tipo e código",1,0
+metadados,08A (metadados da exportação),moeda,não,texto,"contagem, flag ou categoria conforme tipo e código",1,0
+metadados,08A (metadados da exportação),natureza,não,texto,"contagem, flag ou categoria conforme tipo e código",1,0
+metadados,08A (metadados da exportação),periodo_fim_exclusivo,não,texto,data/período UTC,1,0
+metadados,08A (metadados da exportação),periodo_inicio,não,texto,data/período UTC,1,0
+metadados,08A (metadados da exportação),projeto,não,texto,"contagem, flag ou categoria conforme tipo e código",1,0
+metadados,08A (metadados da exportação),tabelas_gold_origem,não,inteiro,"contagem, flag ou categoria conforme tipo e código",1,0
+metadados,08A (metadados da exportação),tentativas,não,inteiro,"contagem, flag ou categoria conforme tipo e código",1,0
+metadados,08A (metadados da exportação),unidade_monetaria_padrao,não,texto,"contagem, flag ou categoria conforme tipo e código",1,0
+metadados,08A (metadados da exportação),verificacoes_gold_revalidadas,não,inteiro,"contagem, flag ou categoria conforme tipo e código",1,0
+metadados,08A (metadados da exportação),verificacoes_rastreadas_ate_fase7,não,inteiro,"contagem, flag ou categoria conforme tipo e código",1,0
+metadados,08A (metadados da exportação),versao,sim,texto,"contagem, flag ou categoria conforme tipo e código",1,0
+ml_capacidade,pagamentos_gold.comparacao_capacidade_recorrencia,amostra,sim,texto,"contagem, flag ou categoria conforme tipo e código",6,0
+ml_capacidade,pagamentos_gold.comparacao_capacidade_recorrencia,capacidade_pct,sim,inteiro,percentual 0–100,6,0
+ml_capacidade,pagamentos_gold.comparacao_capacidade_recorrencia,observacoes,não,inteiro,"contagem, flag ou categoria conforme tipo e código",6,0
+ml_capacidade,pagamentos_gold.comparacao_capacidade_recorrencia,positivos,não,inteiro,"contagem, flag ou categoria conforme tipo e código",6,0
+ml_capacidade,pagamentos_gold.comparacao_capacidade_recorrencia,selecionados,não,inteiro,"contagem, flag ou categoria conforme tipo e código",6,0
+ml_capacidade,pagamentos_gold.comparacao_capacidade_recorrencia,sobreposicao,não,inteiro,"contagem, flag ou categoria conforme tipo e código",6,0
+ml_capacidade,pagamentos_gold.comparacao_capacidade_recorrencia,positivos_modelo,não,inteiro,"contagem, flag ou categoria conforme tipo e código",6,0
+ml_capacidade,pagamentos_gold.comparacao_capacidade_recorrencia,positivos_recencia,não,inteiro,"contagem, flag ou categoria conforme tipo e código",6,0
+ml_capacidade,pagamentos_gold.comparacao_capacidade_recorrencia,delta_positivos,não,inteiro,"contagem, flag ou categoria conforme tipo e código",6,0
+ml_capacidade,pagamentos_gold.comparacao_capacidade_recorrencia,precisao_modelo,não,decimal,proporção,6,0
+ml_capacidade,pagamentos_gold.comparacao_capacidade_recorrencia,precisao_recencia,não,decimal,proporção,6,0
+ml_capacidade,pagamentos_gold.comparacao_capacidade_recorrencia,delta_precisao,não,decimal,proporção,6,0
+ml_capacidade,pagamentos_gold.comparacao_capacidade_recorrencia,cobertura_modelo,não,decimal,proporção,6,0
+ml_capacidade,pagamentos_gold.comparacao_capacidade_recorrencia,cobertura_recencia,não,decimal,proporção,6,0
+ml_capacidade,pagamentos_gold.comparacao_capacidade_recorrencia,lift_modelo,não,decimal,razão,6,0
+ml_capacidade,pagamentos_gold.comparacao_capacidade_recorrencia,lift_recencia,não,decimal,razão,6,0
+ml_friccao,pagamentos_gold.diagnostico_friccao_modelo_recorrencia,amostra,sim,texto,"contagem, flag ou categoria conforme tipo e código",6,0
+ml_friccao,pagamentos_gold.diagnostico_friccao_modelo_recorrencia,segmento_friccao,sim,texto,"contagem, flag ou categoria conforme tipo e código",6,0
+ml_friccao,pagamentos_gold.diagnostico_friccao_modelo_recorrencia,observacoes,não,inteiro,"contagem, flag ou categoria conforme tipo e código",6,0
+ml_friccao,pagamentos_gold.diagnostico_friccao_modelo_recorrencia,positivos,não,inteiro,"contagem, flag ou categoria conforme tipo e código",6,0
+ml_friccao,pagamentos_gold.diagnostico_friccao_modelo_recorrencia,prevalencia,não,decimal,métrica conforme definição / sem unidade,6,0
+ml_friccao,pagamentos_gold.diagnostico_friccao_modelo_recorrencia,probabilidade_media,não,decimal,métrica conforme definição / sem unidade,6,0
+ml_friccao,pagamentos_gold.diagnostico_friccao_modelo_recorrencia,ap_modelo,não,decimal,métrica conforme definição / sem unidade,6,0
+ml_friccao,pagamentos_gold.diagnostico_friccao_modelo_recorrencia,ap_recencia,não,decimal,métrica conforme definição / sem unidade,6,0
+ml_friccao,pagamentos_gold.diagnostico_friccao_modelo_recorrencia,selecionados_modelo_10pct,não,inteiro,"contagem, flag ou categoria conforme tipo e código",6,0
+ml_friccao,pagamentos_gold.diagnostico_friccao_modelo_recorrencia,selecionados_recencia_10pct,não,inteiro,"contagem, flag ou categoria conforme tipo e código",6,0
+ml_friccao,pagamentos_gold.diagnostico_friccao_modelo_recorrencia,positivos_modelo_10pct,não,inteiro,"contagem, flag ou categoria conforme tipo e código",6,0
+ml_friccao,pagamentos_gold.diagnostico_friccao_modelo_recorrencia,positivos_recencia_10pct,não,inteiro,"contagem, flag ou categoria conforme tipo e código",6,0
+ml_governanca,pagamentos_controle.decisao_governanca_recorrencia,modelo,sim,texto,categoria/texto ou flag conforme tipo,1,0
+ml_governanca,pagamentos_controle.decisao_governanca_recorrencia,recomendacao,não,texto,"contagem, flag ou categoria conforme tipo e código",1,0
+ml_governanca,pagamentos_controle.decisao_governanca_recorrencia,liberacao,não,texto,"contagem, flag ou categoria conforme tipo e código",1,0
+ml_governanca,pagamentos_controle.decisao_governanca_recorrencia,meses_alerta_calibracao,não,inteiro,"contagem, flag ou categoria conforme tipo e código",1,0
+ml_governanca,pagamentos_controle.decisao_governanca_recorrencia,delta_positivos_10pct,não,inteiro,"contagem, flag ou categoria conforme tipo e código",1,0
+ml_governanca,pagamentos_controle.decisao_governanca_recorrencia,delta_precisao_10pct,não,decimal,proporção,1,0
+ml_governanca,pagamentos_controle.decisao_governanca_recorrencia,ic95_inf_delta_precisao_pp,não,decimal,pontos percentuais,1,0
+ml_governanca,pagamentos_controle.decisao_governanca_recorrencia,ic95_sup_delta_precisao_pp,não,decimal,pontos percentuais,1,0
+ml_governanca,pagamentos_controle.decisao_governanca_recorrencia,restricoes,não,texto,"contagem, flag ou categoria conforme tipo e código",1,0
+ml_importancia,pagamentos_gold.interpretabilidade_modelo_recorrencia,modelo,não,texto,categoria/texto ou flag conforme tipo,15,0
+ml_importancia,pagamentos_gold.interpretabilidade_modelo_recorrencia,amostra,não,texto,"contagem, flag ou categoria conforme tipo e código",15,0
+ml_importancia,pagamentos_gold.interpretabilidade_modelo_recorrencia,tipo,sim,texto,"contagem, flag ou categoria conforme tipo e código",15,0
+ml_importancia,pagamentos_gold.interpretabilidade_modelo_recorrencia,variavel_ou_familia,sim,texto,"contagem, flag ou categoria conforme tipo e código",15,0
+ml_importancia,pagamentos_gold.interpretabilidade_modelo_recorrencia,n_variaveis,não,inteiro,"contagem, flag ou categoria conforme tipo e código",15,0
+ml_importancia,pagamentos_gold.interpretabilidade_modelo_recorrencia,repeticoes,não,inteiro,"contagem, flag ou categoria conforme tipo e código",15,0
+ml_importancia,pagamentos_gold.interpretabilidade_modelo_recorrencia,ap_base,não,decimal,métrica conforme definição / sem unidade,15,0
+ml_importancia,pagamentos_gold.interpretabilidade_modelo_recorrencia,queda_ap_media,não,decimal,métrica conforme definição / sem unidade,15,0
+ml_importancia,pagamentos_gold.interpretabilidade_modelo_recorrencia,desvio_permutacoes,não,decimal,métrica conforme definição / sem unidade,15,0
+ml_importancia,pagamentos_gold.interpretabilidade_modelo_recorrencia,piora_brier_media,não,decimal,métrica conforme definição / sem unidade,15,0
+ml_incerteza,pagamentos_gold.incerteza_modelo_recorrencia,modelo,não,texto,categoria/texto ou flag conforme tipo,4,0
+ml_incerteza,pagamentos_gold.incerteza_modelo_recorrencia,metrica,sim,texto,"contagem, flag ou categoria conforme tipo e código",4,0
+ml_incerteza,pagamentos_gold.incerteza_modelo_recorrencia,estimativa,não,decimal,ver campo metrica,4,0
+ml_incerteza,pagamentos_gold.incerteza_modelo_recorrencia,ic95_inf,não,decimal,ver campo metrica,4,0
+ml_incerteza,pagamentos_gold.incerteza_modelo_recorrencia,ic95_sup,não,decimal,ver campo metrica,4,0
+ml_incerteza,pagamentos_gold.incerteza_modelo_recorrencia,clientes_distintos,não,inteiro,"contagem, flag ou categoria conforme tipo e código",4,0
+ml_incerteza,pagamentos_gold.incerteza_modelo_recorrencia,replicas,não,inteiro,"contagem, flag ou categoria conforme tipo e código",4,0
+ml_incerteza_capacidade,pagamentos_gold.incerteza_capacidade_recorrencia,modelo,não,texto,categoria/texto ou flag conforme tipo,2,0
+ml_incerteza_capacidade,pagamentos_gold.incerteza_capacidade_recorrencia,amostra,não,texto,"contagem, flag ou categoria conforme tipo e código",2,0
+ml_incerteza_capacidade,pagamentos_gold.incerteza_capacidade_recorrencia,capacidade_pct,não,inteiro,percentual 0–100,2,0
+ml_incerteza_capacidade,pagamentos_gold.incerteza_capacidade_recorrencia,metrica,sim,texto,"contagem, flag ou categoria conforme tipo e código",2,0
+ml_incerteza_capacidade,pagamentos_gold.incerteza_capacidade_recorrencia,estimativa,não,decimal,ver campo metrica,2,0
+ml_incerteza_capacidade,pagamentos_gold.incerteza_capacidade_recorrencia,ic95_inf,não,decimal,ver campo metrica,2,0
+ml_incerteza_capacidade,pagamentos_gold.incerteza_capacidade_recorrencia,ic95_sup,não,decimal,ver campo metrica,2,0
+ml_incerteza_capacidade,pagamentos_gold.incerteza_capacidade_recorrencia,clientes_distintos,não,inteiro,"contagem, flag ou categoria conforme tipo e código",2,0
+ml_incerteza_capacidade,pagamentos_gold.incerteza_capacidade_recorrencia,replicas,não,inteiro,"contagem, flag ou categoria conforme tipo e código",2,0
+ml_modelos,pagamentos_gold.avaliacao_modelos_recorrencia,amostra,sim,texto,"contagem, flag ou categoria conforme tipo e código",7,0
+ml_modelos,pagamentos_gold.avaliacao_modelos_recorrencia,modelo,sim,texto,categoria/texto ou flag conforme tipo,7,0
+ml_modelos,pagamentos_gold.avaliacao_modelos_recorrencia,selecionado,não,inteiro,"contagem, flag ou categoria conforme tipo e código",7,0
+ml_modelos,pagamentos_gold.avaliacao_modelos_recorrencia,observacoes,não,inteiro,"contagem, flag ou categoria conforme tipo e código",7,0
+ml_modelos,pagamentos_gold.avaliacao_modelos_recorrencia,positivos,não,inteiro,"contagem, flag ou categoria conforme tipo e código",7,0
+ml_modelos,pagamentos_gold.avaliacao_modelos_recorrencia,prevalencia,não,decimal,métrica conforme definição / sem unidade,7,0
+ml_modelos,pagamentos_gold.avaliacao_modelos_recorrencia,probabilidade_media,não,decimal,métrica conforme definição / sem unidade,7,0
+ml_modelos,pagamentos_gold.avaliacao_modelos_recorrencia,ap,não,decimal,métrica conforme definição / sem unidade,7,0
+ml_modelos,pagamentos_gold.avaliacao_modelos_recorrencia,auc_roc,não,decimal,métrica conforme definição / sem unidade,7,0
+ml_modelos,pagamentos_gold.avaliacao_modelos_recorrencia,ks,não,decimal,métrica conforme definição / sem unidade,7,0
+ml_modelos,pagamentos_gold.avaliacao_modelos_recorrencia,brier,não,decimal,métrica conforme definição / sem unidade,7,0
+ml_modelos,pagamentos_gold.avaliacao_modelos_recorrencia,log_loss,não,decimal,métrica conforme definição / sem unidade,7,0
+ml_modelos,pagamentos_gold.avaliacao_modelos_recorrencia,selecionados_10pct,não,inteiro,"contagem, flag ou categoria conforme tipo e código",7,0
+ml_modelos,pagamentos_gold.avaliacao_modelos_recorrencia,positivos_10pct,não,inteiro,"contagem, flag ou categoria conforme tipo e código",7,0
+ml_modelos,pagamentos_gold.avaliacao_modelos_recorrencia,precisao_10pct,não,decimal,proporção,7,0
+ml_modelos,pagamentos_gold.avaliacao_modelos_recorrencia,cobertura_10pct,não,decimal,proporção,7,0
+ml_modelos,pagamentos_gold.avaliacao_modelos_recorrencia,lift_10pct,não,decimal,razão,7,0
+ml_monitoramento,pagamentos_gold.monitoramento_desempenho_recorrencia,data_ref,sim,texto,data/período UTC,4,0
+ml_monitoramento,pagamentos_gold.monitoramento_desempenho_recorrencia,amostra,não,texto,"contagem, flag ou categoria conforme tipo e código",4,0
+ml_monitoramento,pagamentos_gold.monitoramento_desempenho_recorrencia,modelo,não,texto,categoria/texto ou flag conforme tipo,4,0
+ml_monitoramento,pagamentos_gold.monitoramento_desempenho_recorrencia,observacoes,não,inteiro,"contagem, flag ou categoria conforme tipo e código",4,0
+ml_monitoramento,pagamentos_gold.monitoramento_desempenho_recorrencia,positivos,não,inteiro,"contagem, flag ou categoria conforme tipo e código",4,0
+ml_monitoramento,pagamentos_gold.monitoramento_desempenho_recorrencia,prevalencia,não,decimal,métrica conforme definição / sem unidade,4,0
+ml_monitoramento,pagamentos_gold.monitoramento_desempenho_recorrencia,probabilidade_media,não,decimal,métrica conforme definição / sem unidade,4,0
+ml_monitoramento,pagamentos_gold.monitoramento_desempenho_recorrencia,gap_calibracao,não,decimal,métrica conforme definição / sem unidade,4,0
+ml_monitoramento,pagamentos_gold.monitoramento_desempenho_recorrencia,ece_10_faixas,não,decimal,métrica conforme definição / sem unidade,4,0
+ml_monitoramento,pagamentos_gold.monitoramento_desempenho_recorrencia,ap_modelo,não,decimal,métrica conforme definição / sem unidade,4,0
+ml_monitoramento,pagamentos_gold.monitoramento_desempenho_recorrencia,ap_recencia,não,decimal,métrica conforme definição / sem unidade,4,0
+ml_monitoramento,pagamentos_gold.monitoramento_desempenho_recorrencia,delta_ap,não,decimal,métrica conforme definição / sem unidade,4,0
+ml_monitoramento,pagamentos_gold.monitoramento_desempenho_recorrencia,auc_roc,não,decimal,métrica conforme definição / sem unidade,4,0
+ml_monitoramento,pagamentos_gold.monitoramento_desempenho_recorrencia,brier_modelo,não,decimal,métrica conforme definição / sem unidade,4,0
+ml_monitoramento,pagamentos_gold.monitoramento_desempenho_recorrencia,brier_recencia,não,decimal,métrica conforme definição / sem unidade,4,0
+ml_monitoramento,pagamentos_gold.monitoramento_desempenho_recorrencia,melhoria_brier,não,decimal,métrica conforme definição / sem unidade,4,0
+ml_monitoramento,pagamentos_gold.monitoramento_desempenho_recorrencia,status_calibracao,não,texto,categoria/texto ou flag conforme tipo,4,0
+ml_monitoramento,pagamentos_gold.monitoramento_desempenho_recorrencia,status_relativo,não,texto,categoria/texto ou flag conforme tipo,4,0
+ml_psi,pagamentos_gold.monitoramento_distribuicoes_recorrencia,data_ref,sim,texto,data/período UTC,54,0
+ml_psi,pagamentos_gold.monitoramento_distribuicoes_recorrencia,amostra,não,texto,"contagem, flag ou categoria conforme tipo e código",54,0
+ml_psi,pagamentos_gold.monitoramento_distribuicoes_recorrencia,variavel,sim,texto,"contagem, flag ou categoria conforme tipo e código",54,0
+ml_psi,pagamentos_gold.monitoramento_distribuicoes_recorrencia,referencia,não,texto,"contagem, flag ou categoria conforme tipo e código",54,0
+ml_psi,pagamentos_gold.monitoramento_distribuicoes_recorrencia,n_referencia,não,inteiro,"contagem, flag ou categoria conforme tipo e código",54,0
+ml_psi,pagamentos_gold.monitoramento_distribuicoes_recorrencia,observacoes,não,inteiro,"contagem, flag ou categoria conforme tipo e código",54,0
+ml_psi,pagamentos_gold.monitoramento_distribuicoes_recorrencia,n_faixas,não,inteiro,"contagem, flag ou categoria conforme tipo e código",54,0
+ml_psi,pagamentos_gold.monitoramento_distribuicoes_recorrencia,psi,não,decimal,métrica conforme definição / sem unidade,54,0
+ml_psi,pagamentos_gold.monitoramento_distribuicoes_recorrencia,status_psi,não,texto,categoria/texto ou flag conforme tipo,54,0
+prioridades,pagamentos_gold.carteira_prioridades,regra_id,sim,texto,"contagem, flag ou categoria conforme tipo e código",7,0
+prioridades,pagamentos_gold.carteira_prioridades,motivo_inicial,não,texto,categoria/texto ou flag conforme tipo,7,0
+prioridades,pagamentos_gold.carteira_prioridades,frente,não,texto,"contagem, flag ou categoria conforme tipo e código",7,0
+prioridades,pagamentos_gold.carteira_prioridades,responsavel_proposto,não,texto,"contagem, flag ou categoria conforme tipo e código",7,0
+prioridades,pagamentos_gold.carteira_prioridades,acao_proposta,não,texto,categoria/texto ou flag conforme tipo,7,0
+prioridades,pagamentos_gold.carteira_prioridades,indicador_proposto,não,texto,"contagem, flag ou categoria conforme tipo e código",7,0
+prioridades,pagamentos_gold.carteira_prioridades,tratamento_crm,não,texto,"contagem, flag ou categoria conforme tipo e código",7,0
+prioridades,pagamentos_gold.carteira_prioridades,restricao,não,texto,categoria/texto ou flag conforme tipo,7,0
+prioridades,pagamentos_gold.carteira_prioridades,investigavel_esperado,não,inteiro,"contagem, flag ou categoria conforme tipo e código",7,0
+prioridades,pagamentos_gold.carteira_prioridades,posicao_na_frente,não,inteiro,"contagem, flag ou categoria conforme tipo e código",7,3
+prioridades,pagamentos_gold.carteira_prioridades,episodios_recusados,não,inteiro,"contagem, flag ou categoria conforme tipo e código",7,0
+prioridades,pagamentos_gold.carteira_prioridades,base_7d,não,inteiro,"contagem, flag ou categoria conforme tipo e código",7,0
+prioridades,pagamentos_gold.carteira_prioridades,recuperados_7d,não,inteiro,"contagem, flag ou categoria conforme tipo e código",7,0
+prioridades,pagamentos_gold.carteira_prioridades,confirmados_7d,não,inteiro,"contagem, flag ou categoria conforme tipo e código",7,0
+prioridades,pagamentos_gold.carteira_prioridades,sem_aprovacao_7d,não,inteiro,"contagem, flag ou categoria conforme tipo e código",7,0
+prioridades,pagamentos_gold.carteira_prioridades,clientes_sem_aprovacao_7d,não,inteiro,"contagem, flag ou categoria conforme tipo e código",7,0
+prioridades,pagamentos_gold.carteira_prioridades,volume_sem_aprovacao_7d_centavos,não,inteiro,centavos BRL,7,0
+prioridades,pagamentos_gold.carteira_prioridades,episodios_investigaveis,não,inteiro,"contagem, flag ou categoria conforme tipo e código",7,0
+prioridades,pagamentos_gold.carteira_prioridades,volume_investigavel_centavos,não,inteiro,centavos BRL,7,0
+prioridades,pagamentos_gold.carteira_prioridades,coorte_base_30d,não,inteiro,"contagem, flag ou categoria conforme tipo e código",7,0
+prioridades,pagamentos_gold.carteira_prioridades,coorte_recorrentes_30d,não,inteiro,"contagem, flag ou categoria conforme tipo e código",7,0
+prioridades,pagamentos_gold.carteira_prioridades,coorte_base_reduzida,não,inteiro,"contagem, flag ou categoria conforme tipo e código",7,0
+prioridades,pagamentos_gold.carteira_prioridades,nivel_evidencia,não,texto,"contagem, flag ou categoria conforme tipo e código",7,0
+prioridades,pagamentos_gold.carteira_prioridades,estimativa_esforco,não,texto,"contagem, flag ou categoria conforme tipo e código",7,0
+resumo,pagamentos_gold.resumo_executivo,tentativas,sim,inteiro,"contagem, flag ou categoria conforme tipo e código",1,0
+resumo,pagamentos_gold.resumo_executivo,aprovadas,não,inteiro,"contagem, flag ou categoria conforme tipo e código",1,0
+resumo,pagamentos_gold.resumo_executivo,recusadas,não,inteiro,"contagem, flag ou categoria conforme tipo e código",1,0
+resumo,pagamentos_gold.resumo_executivo,indeterminadas,não,inteiro,"contagem, flag ou categoria conforme tipo e código",1,0
+resumo,pagamentos_gold.resumo_executivo,retransmissoes,não,inteiro,"contagem, flag ou categoria conforme tipo e código",1,0
+resumo,pagamentos_gold.resumo_executivo,volume_tentativas_recusadas_centavos,não,inteiro,centavos BRL,1,0
+resumo,pagamentos_gold.resumo_executivo,episodios,não,inteiro,"contagem, flag ou categoria conforme tipo e código",1,0
+resumo,pagamentos_gold.resumo_executivo,aprovados_inicio,não,inteiro,"contagem, flag ou categoria conforme tipo e código",1,0
+resumo,pagamentos_gold.resumo_executivo,recusados_inicio,não,inteiro,"contagem, flag ou categoria conforme tipo e código",1,0
+resumo,pagamentos_gold.resumo_executivo,indeterminados_inicio,não,inteiro,"contagem, flag ou categoria conforme tipo e código",1,0
+resumo,pagamentos_gold.resumo_executivo,base_7d,não,inteiro,"contagem, flag ou categoria conforme tipo e código",1,0
+resumo,pagamentos_gold.resumo_executivo,recuperados_7d,não,inteiro,"contagem, flag ou categoria conforme tipo e código",1,0
+resumo,pagamentos_gold.resumo_executivo,confirmados_7d,não,inteiro,"contagem, flag ou categoria conforme tipo e código",1,0
+resumo,pagamentos_gold.resumo_executivo,sem_aprovacao_7d,não,inteiro,"contagem, flag ou categoria conforme tipo e código",1,0
+resumo,pagamentos_gold.resumo_executivo,volume_recusado_inicio_centavos,não,inteiro,centavos BRL,1,0
+resumo,pagamentos_gold.resumo_executivo,volume_sem_aprovacao_7d_centavos,não,inteiro,centavos BRL,1,0
+resumo,pagamentos_gold.resumo_executivo,volume_confirmado_centavos,não,inteiro,centavos BRL,1,0
+resumo,pagamentos_gold.resumo_executivo,volume_revertido_centavos,não,inteiro,centavos BRL,1,0
+resumo,pagamentos_gold.resumo_executivo,volume_liquido_centavos,não,inteiro,centavos BRL,1,0
+resumo,pagamentos_gold.resumo_executivo,receita_liquida_centavos,não,inteiro,centavos BRL,1,0
+resumo,pagamentos_gold.resumo_executivo,custo_centavos,não,inteiro,centavos BRL,1,0
+resumo,pagamentos_gold.resumo_executivo,perda_centavos,não,inteiro,centavos BRL,1,0
+resumo,pagamentos_gold.resumo_executivo,contribuicao_centavos,não,inteiro,centavos BRL,1,0
+resumo,pagamentos_gold.resumo_executivo,volume_investigavel_centavos,não,inteiro,centavos BRL,1,0
+resumo,pagamentos_gold.resumo_executivo,episodios_investigaveis,não,inteiro,"contagem, flag ou categoria conforme tipo e código",1,0
+segmentos,pagamentos_gold.segmentos_clientes,segmento,sim,texto,"contagem, flag ou categoria conforme tipo e código",8,0
+segmentos,pagamentos_gold.segmentos_clientes,clientes,não,inteiro,"contagem, flag ou categoria conforme tipo e código",8,0
+segmentos,pagamentos_gold.segmentos_clientes,episodios,não,inteiro,"contagem, flag ou categoria conforme tipo e código",8,0
+segmentos,pagamentos_gold.segmentos_clientes,frequencia_2025,não,inteiro,"contagem, flag ou categoria conforme tipo e código",8,0
+segmentos,pagamentos_gold.segmentos_clientes,frequencia_90d,não,inteiro,"contagem, flag ou categoria conforme tipo e código",8,0
+segmentos,pagamentos_gold.segmentos_clientes,friccoes_investigaveis_90d,não,inteiro,"contagem, flag ou categoria conforme tipo e código",8,0
+segmentos,pagamentos_gold.segmentos_clientes,volume_investigavel_90d_centavos,não,inteiro,centavos BRL,8,0
+segmentos,pagamentos_gold.segmentos_clientes,volume_liquido_centavos,não,inteiro,centavos BRL,8,0
+segmentos,pagamentos_gold.segmentos_clientes,receita_liquida_centavos,não,inteiro,centavos BRL,8,0
+segmentos,pagamentos_gold.segmentos_clientes,custo_centavos,não,inteiro,centavos BRL,8,0
+segmentos,pagamentos_gold.segmentos_clientes,perda_centavos,não,inteiro,centavos BRL,8,0
+segmentos,pagamentos_gold.segmentos_clientes,contribuicao_centavos,não,inteiro,centavos BRL,8,0
+segmentos,pagamentos_gold.segmentos_clientes,recencia_media_dias,não,decimal,dias,8,2
